@@ -1,0 +1,188 @@
+.fa-brands {
+    background-color: rgb(194, 189, 189);
+    color: rgb(242, 231, 231);
+    border-radius: 50%;
+}
+.fa-brands:hover{
+    background-color: white;
+}
+.nav-item-schedule{
+    border-radius: 50px;
+    margin-right: 90px;
+    height: 37px;
+
+
+}
+.nav-item-schedule i{
+    border-radius: 50%;
+    height: 35px;
+    background-color: orangered;
+}
+.nav-item:hover{
+    background-color: rgb(237, 232, 232);
+    color: orangered;
+    border-radius: 10px;
+}
+.banner-01{
+    position: relative;
+    background-image: url(../images/banner-01.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 110vh;
+    background-repeat: no-repeat;
+}
+.imgtext p{
+  position: absolute;               
+  top: 28%;                          
+  left: 28%;                           
+  transform: translate(-50%, -50%);   
+  color: white;  
+  font-size: 20px;  
+  background-color: white;
+  color: rgb(34, 76, 34); 
+  padding: 5px 10px;                                     
+}
+.imgtext b{
+    color: orangered;
+    font-weight: normal;
+}
+.imgtext h1{
+    position: absolute;               
+    top: 48%;                          
+    left: 36%;                           
+    transform: translate(-50%, -50%);     
+    color: white;
+    font-weight: bold;
+    font-size: 48px;
+
+}
+.banner-02{
+    position: relative;
+    padding-top: 150px;
+    margin-bottom: 50px;
+}
+.banner-02 image{
+    position: absolute;
+    transform: translate(-50%, -30%);
+}
+.banner-02 .small-icon{
+    position: absolute;
+    top: 78%;
+    left: 1.5%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    height: 80px;
+    width: 80px;
+    padding: 10px;
+    color: black;
+    background-color: orangered;
+}
+.accordion{
+    
+    margin-top: 125px;
+    margin-bottom: 0%;
+    
+}
+.accordion-button:hover{
+    color: orangered;
+}
+.column-03{
+    border: 1px solid rgb(202, 192, 192);
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    border-radius: 10px;
+    margin-bottom: 125px;
+
+}
+.banner-03{
+    position: relative;
+}
+.banner-03-img-01{
+    position: absolute;
+}
+.banner-03-text p{
+    position: absolute;
+    left: 50%;
+    top: 22%;
+    transform: translate(-50%, -50%);
+    color: orangered;
+    font-weight: bold;
+}
+.banner-03-text h2{
+    position: absolute;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-weight: bold;
+
+}
+.banner-03-img-02 .rounded{
+    position: absolute;
+    left: 50%;
+    right: 50%;
+    transform: translate(-50%, -50%);
+    width: 150vh;
+}
+.banner-03-img-02 i{
+    position:absolute;
+    left: 50%;
+    right: 50%;
+    transform: translate(-50%, -50%);
+}
+.banner-04-features{
+    border-radius: 10px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.3);
+}
+.banner-04-img{
+    height:400px;
+    width: auto;
+}
+.banner-06{
+    position:relative;
+    margin-top: 120px;
+}
+.banner-06-img{
+    position: absolute;
+}
+.banner-06-text p{
+    position: absolute;
+    left: 50%;
+    top: 7.5%;
+    transform: translate(-50%, -50%);
+    color: orangered;
+    font-weight: bold;
+}
+.banner-06-text h2{
+    position: absolute;
+    top: 12.5%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-weight: bold;
+
+}
+.banner-06-center{
+    position: relative;
+    left: 48%;
+    right: 52%;
+    transform: translate(-50%, -50%);
+    
+
+}
+.contact-img-01{
+    position: relative;
+}
+.contact-imgtext-01 p{
+    position: absolute;
+    top:31%;
+    left: 50.5%;
+    transform: translate(-50%, -50%);
+    border-radius: 1px;
+}
+.contact-imgtext-01 h1{
+    position: absolute;
+    top:55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
